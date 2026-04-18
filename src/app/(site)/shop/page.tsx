@@ -244,7 +244,7 @@ export default function ShopPage() {
 
           <motion.div
             layout
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-20"
           >
             <AnimatePresence mode="popLayout">
               {filtered.map((product, i) => (
@@ -304,20 +304,24 @@ export default function ShopPage() {
                     <p className="text-[10px] tracking-[0.22em] uppercase mb-1.5" style={{ color: "#7C6D5A" }}>
                       {product.notes}
                     </p>
-                    <h3 className="font-heading text-xl font-semibold text-text-primary group-hover:text-(--button-gold) transition-colors duration-300 mb-2">
+                    <h3 className="font-heading text-xl font-semibold transition-colors duration-300 mb-2" style={{ color: "#3C2218" }}>
                       {product.name}
                     </h3>
-                    <p className="text-sm leading-relaxed line-clamp-2 mb-4"
-                      style={{ fontFamily: "var(--font-montserrat)", color: "#7C6D5A" }}
-                    >
-                      {product.description}
+                    <p className="text-sm leading-relaxed mb-4" style={{ fontFamily: "var(--font-montserrat)", color: "#7C6D5A" }}>
+                      {`${product.description.split(".")[0] || product.description}.`}{" "}
+                      <Link
+                        href={`/shop/${product.id}`}
+                        className="text-[11px] opacity-75"
+                      >
+                        See more
+                      </Link>
                     </p>
                     <div className="flex items-center justify-between">
                       <div className="flex items-baseline gap-1.5">
-                        <span className="font-heading text-lg font-semibold text-text-primary">
+                        <span className="font-heading text-2xl font-semibold text-text-primary">
                           ${product.price50ml}
                         </span>
-                        <span className="text-[11px]"
+                        <span className="text-sm"
                           style={{ color: "#7C6D5A" }}
                         >
                           / 50ml
