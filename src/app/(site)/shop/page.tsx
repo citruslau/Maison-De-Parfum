@@ -307,7 +307,7 @@ export default function ShopPage() {
                     <h3 className="font-heading text-xl font-semibold transition-colors duration-300 mb-2" style={{ color: "#3C2218" }}>
                       {product.name}
                     </h3>
-                    <p className="text-sm leading-relaxed mb-4" style={{ fontFamily: "var(--font-montserrat)", color: "#7C6D5A" }}>
+                    <p className="text-sm leading-relaxed mb-3" style={{ fontFamily: "var(--font-montserrat)", color: "#7C6D5A" }}>
                       {`${product.description.split(".")[0] || product.description}.`}{" "}
                       <Link
                         href={`/shop/${product.id}`}
@@ -316,7 +316,7 @@ export default function ShopPage() {
                         See more
                       </Link>
                     </p>
-                    <div className="mt-auto flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-3 pt-2">
                       <div className="flex items-baseline gap-1.5">
                         <span className="font-heading text-2xl font-semibold text-text-primary">
                           ${product.price50ml}
