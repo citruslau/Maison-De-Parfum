@@ -262,7 +262,7 @@ export default function ShopPage() {
                     y: 12,
                     transition: { duration: 0.25, ease: EASE },
                   }}
-                  className="group"
+                  className="group flex flex-col h-full"
                 >
                   {/* Image area */}
                   <div className="relative h-72 md:h-80 bg-(--bridal-white) border border-(--muted-sand) rounded overflow-hidden mb-5">
@@ -300,7 +300,7 @@ export default function ShopPage() {
                   </div>
 
                   {/* Card info */}
-                  <div>
+                  <div className="flex flex-col h-full">
                     <p className="text-[10px] tracking-[0.22em] uppercase mb-1.5" style={{ color: "#7C6D5A" }}>
                       {product.notes}
                     </p>
@@ -316,7 +316,7 @@ export default function ShopPage() {
                         See more
                       </Link>
                     </p>
-                    <div className="flex items-center justify-between">
+                    <div className="mt-auto flex items-center justify-between">
                       <div className="flex items-baseline gap-1.5">
                         <span className="font-heading text-2xl font-semibold text-text-primary">
                           ${product.price50ml}
